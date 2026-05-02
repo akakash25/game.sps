@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    overflow: hidden;
+}
+
+.screen {
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.active {
+    display: flex;
+}
+
+/* 🚀 Welcome Screen */
+#welcome-screen {
+    background: linear-gradient(135deg, #111827, #1e3a8a);
+}
+
+.welcome-box {
+    text-align: center;
+}
+
+.welcome-box h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+
+    color: #38bdf8;
+    text-shadow: 0 0 20px #38bdf8;
+}
+
+.welcome-box p {
+    margin-bottom: 30px;
+    color: #cbd5e1;
+}
+
+.welcome-box button {
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    background: #38bdf8;
+    color: black;
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.welcome-box button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+/* 🎮 Game Screen */
+#game-screen {
+    background: linear-gradient(135deg, #020617, #0f172a);
+
+    flex-direction: column;
+
+    padding: 20px;
+}
+
+.top-bar {
+    width: 100%;
+    max-width: 500px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+.top-bar h2 {
+    color: #38bdf8;
+}
+
+.score-box {
+    background: #1e293b;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+
+.battle-box {
+    display: flex;
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+.choice-box {
+    width: 140px;
+    height: 140px;
+
+    background: #1e293b;
+
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 0 20px rgba(56,189,248,0.2);
+}
+
+.choice-box p {
+    font-size: 50px;
+    margin-top: 10px;
+}
+
+#result {
+    margin-bottom: 30px;
+    color: #f8fafc;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.buttons button {
+    width: 80px;
+    height: 80px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #38bdf8;
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 25px #38bdf8;
+}
+
+@media (max-width: 500px) {
+
+    .battle-box {
+        flex-direction: row;
+    }
+
+    .choice-box {
+        width: 120px;
+        height: 120px;
+    }
+
+    .welcome-box h1 {
+        font-size: 38px;
+    }
+}

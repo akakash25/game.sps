@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future RPS Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🚀 Welcome Screen -->
+<div id="welcome-screen" class="screen active">
+    <div class="welcome-box">
+        <h1>🎮 Future Battle</h1>
+        <p>Rock • Paper • Scissors</p>
+
+        <button onclick="startGame()">START GAME</button>
+    </div>
+</div>
+
+<!-- 🎮 Game Screen -->
+<div id="game-screen" class="screen">
+
+    <div class="top-bar">
+        <h2>⚡ Future Battle</h2>
+        <div class="score-box">
+            Score: <span id="score">0</span>
+        </div>
+    </div>
+
+    <div class="battle-box">
+        <div class="choice-box">
+            <h3>You</h3>
+            <p id="player-choice">❔</p>
+        </div>
+
+        <div class="choice-box">
+            <h3>Bot</h3>
+            <p id="computer-choice">❔</p>
+        </div>
+    </div>
+
+    <h2 id="result">Choose your move</h2>
+
+    <div class="buttons">
+        <button onclick="playGame('Rock')">✊</button>
+        <button onclick="playGame('Paper')">✋</button>
+        <button onclick="playGame('Scissors')">✌️</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
